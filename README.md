@@ -1,4 +1,4 @@
-# 💧 Tra-Cy — Groundwater Depletion Attribution Engine
+# Tra-Cy — Groundwater Depletion Attribution Engine
 
 **SmartEarth 2026 Hackathon | Water Resource Management Track | Team Cupcakes**
 
@@ -17,12 +17,12 @@ Tra-Cy attributes groundwater depletion stress to specific industrial sectors us
 
 | Page | Description |
 |---|---|
-| 🏠 Home | Crisis overview, global stats, solution teaser |
-| 🗺 Interactive Map | GEE-powered InSAR heatmap + CHIRPS rainfall anomaly |
-| 📊 Sector Attribution | RF + Ridge ML attribution engine (pie, bar, comparison) |
-| 🔄 Recovery Simulator | Physics-informed what-if sliders → animated recovery charts |
-| 📜 Policy Context | Rajasthan GW Act 2024 + CGWB + CGWA alignment |
-| ℹ️ About | Team, methodology, data sources |
+| Home | Crisis overview, global stats, solution teaser |
+| Interactive Map | GEE-powered InSAR heatmap + CHIRPS rainfall anomaly |
+| Sector Attribution | RF + Ridge ML attribution engine (pie, bar, comparison) |
+| Recovery Simulator | Physics-informed what-if sliders → animated recovery charts |
+| Policy Context | Rajasthan GW Act 2024 + CGWB + CGWA alignment |
+| About | Team, methodology, data sources |
 
 ---
 
@@ -39,9 +39,6 @@ earthengine authenticate
 # 3. Run the app
 streamlit run app.py
 ```
-
-The app runs in **fallback mode** without GEE credentials — all features work with high-fidelity synthetic data calibrated to CGWB 2024 assessments.
-
 ---
 
 ## Project Structure
@@ -90,11 +87,11 @@ Tra-Cy/
 
 ## Policy Alignment
 
-- ✅ Rajasthan Ground Water (Conservation and Management) Authority Act, 2024
-- ✅ CGWB Dynamic Ground Water Resources Assessment 2024
-- ✅ CGWA NOC Guidelines for Industries
-- ✅ UN SDG 6 (Clean Water), SDG 13 (Climate Action)
+- Rajasthan Ground Water (Conservation and Management) Authority Act, 2024
+- CGWB Dynamic Ground Water Resources Assessment 2024
+- CGWA NOC Guidelines for Industries
+- UN SDG 6 (Clean Water), SDG 13 (Climate Action)
 
 ---
 
-*Built with ❤️ by Team Cupcakes for SmartEarth 2026*
+*Team Cupcakes for SmartEarth 2026*
